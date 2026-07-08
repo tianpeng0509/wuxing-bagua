@@ -1,0 +1,12 @@
+node_modules/
+src/
+scripts/
+public/
+ios/
+capacitor.config.json
+package.json
+package-lock.json
+tsconfig.json
+vite.config.ts
+start.bat
+serve.mjs
